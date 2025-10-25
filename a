@@ -1,0 +1,99 @@
+#include <iostream>
+using namespace std;
+
+//int main() {
+//    int min, max, number;
+//
+//    cout << "Enter minimum value: ";
+//    cin >> min;
+//    cout << "Enter maximum value: ";
+//    cin >> max;
+//
+//    do {
+//        cout << "Enter a number between " << min << " and " << max << ": ";
+//        cin >> number;
+//
+//        if (number < min || number > max) {
+//            cout << "Incorrect! Please try again.\n";
+//        }
+//    } while (number < min || number > max);
+//
+//    cout << "Correct! You entered: " << number << endl;
+//}
+
+//int main() {
+//    int num1, num2, answer, correctAnswer;
+//    int difficulty;
+//
+//    cout << "Enter first number: ";
+//    cin >> num1;
+//    cout << "Enter second number: ";
+//    cin >> num2;
+//
+//    correctAnswer = num1 * num2;
+//
+//    cout << "What is " << num1 << " x " << num2 << " = ? ";
+//    cin >> answer;
+//
+//    if (answer == correctAnswer) {
+//        cout << "Correct!\n";
+//    }
+//    else {
+//        cout << "Wrong! The correct answer is " << correctAnswer << endl;
+//    }
+//
+//    cout << "\nDifficulty levels:\n";
+//    cout << "1 - Easy (numbers 1-5)\n";
+//    cout << "2 - Medium (numbers 1-10)\n";
+//    cout << "3 - Hard (numbers 1-15)\n";
+//    cout << "Your assessment: ";
+//
+//    int maxNum = (num1 > num2) ? num1 : num2;
+//
+//    if (maxNum <= 5) {
+//        difficulty = 1;
+//        cout << "Easy level\n";
+//    }
+//    else if (maxNum <= 10) {
+//        difficulty = 2;
+//        cout << "Medium level\n";
+//    }
+//    else {
+//        difficulty = 3;
+//        cout << "Hard level\n";
+//    }
+//}
+
+int main() {
+    int n;
+
+    cout << "Enter size of diamond (odd number): ";
+    cin >> n;
+
+    if (n % 2 == 0) {
+        cout << "Please enter an odd number!\n";
+        return 1;
+    }
+
+    int middle = n / 2;
+
+    for (int i = 0; i <= middle; i++) {
+        for (int j = 0; j < middle - i; j++) {
+            cout << " ";
+        }
+        for (int j = 0; j < 2 * i + 1; j++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
+
+    for (int i = middle - 1; i >= 0; i--) {
+        for (int j = 0; j < middle - i; j++) {
+            cout << " ";
+        }
+        for (int j = 0; j < 2 * i + 1; j++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
+}
